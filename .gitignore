@@ -1,9 +1,11 @@
-# Only the gesture project is tracked in this folder
+# Only these projects are tracked in this folder
 /*
 !/.gitignore
 !/README.md
 !/gesture-camera/
 !/gesture-display/
+!/speech-to-text/
+!/speech-display/
 .venv/
 __pycache__/
 .DS_Store
