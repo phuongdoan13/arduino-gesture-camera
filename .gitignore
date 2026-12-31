@@ -1,0 +1,11 @@
+# Only the gesture project is tracked in this folder
+/*
+!/.gitignore
+!/README.md
+!/gesture-camera/
+!/gesture-display/
+.venv/
+__pycache__/
+.DS_Store
+learned_gestures.json
+learned_gestures.tmp
